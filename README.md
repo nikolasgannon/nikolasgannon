@@ -6,7 +6,7 @@ Over the past few months I've experimented with a lot of AI products, tools and 
 
 ### Open source
 
-I have a few planned tools on the way, starting with [Swarm Visualizer for Orca](https://github.com/nikolasgannon/swarm-orca), launching soon under an MIT licence. It polls Orca worktrees and terminals to detect active coding agents, discovers local agent profiles and presets, and streams live activity through an HTTP and SSE event bridge to an interactive browser canvas with a standalone demo mode.
+I have a few planned tools on the way, starting with [Swarm Visualiser for Orca](https://github.com/nikolasgannon/orca-swarm-visualiser), available now under an MIT licence. It polls Orca worktrees and terminals to detect active coding agents, discovers local agent profiles and presets, and streams live activity through an HTTP and SSE event bridge to an interactive browser canvas with a standalone demo mode.
 
 Upcoming tools focus on project structure, repo hygiene and keeping Git worktrees tidy alongside AI coding agents.
 
