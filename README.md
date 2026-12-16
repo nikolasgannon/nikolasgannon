@@ -1,36 +1,30 @@
-### Nikolas Gannon
+# Hi, I'm Nikolas Gannon
 
-I'm a photographer and operations specialist in Sydney, Australia. I run Inner West Event Photography, build deterministic AI workflows and custom apps, and teach small businesses and individuals to set up their own systems.
+📍 **Sydney, Australia** · 📸 **Photographer & Operations Builder** · 🛠️ **Inner West Event Photography**
 
-Over the past few months I've experimented with a lot of AI products, tools and automations. I've come to realise a lot of tools aren't worth it in the long run and I've started to build every project with long-term version control in mind, alongside repeatable Astro.js site setups and design systems. That habit comes from previous work in client services, onboarding and digital customer care where I built shared knowledge bases, training guides and automated templates.
+Photographer by trade, systems builder by habit. I run [Inner West Event Photography](https://www.innerwesteventphotography.com.au), build deterministic AI workflows and custom apps, and help small businesses set up durable, version-controlled systems that actually last.
 
-### Open source
+![Astro](https://img.shields.io/badge/-Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Swift](https://img.shields.io/badge/-Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-I have a few planned tools on the way, starting with [Swarm Visualiser for Orca](https://github.com/nikolasgannon/orca-swarm-visualiser), available now under an MIT licence. It polls Orca worktrees and terminals to detect active coding agents, discovers local agent profiles and presets, and streams live activity through an HTTP and SSE event bridge to an interactive browser canvas with a standalone demo mode.
+## Live & Open Source
 
-Upcoming tools focus on project structure, repo hygiene and keeping Git worktrees tidy alongside AI coding agents.
+- 📸 **[Inner West Event Photography](https://www.innerwesteventphotography.com.au)** · Event photography across Sydney's Inner West
+- 🛰️ **[Swarm Visualiser for Orca](https://github.com/nikolasgannon/orca-swarm-visualiser)** · Open-source MIT add-on for Orca ADE that polls git worktrees and live terminals to map coding agents over HTTP and SSE
+- 🌦️ **[The ENSO Archive](https://github.com/nikolasgannon/theensoarchive)** · Free, open-source severe weather relief directory and El Niño climate guide
+- 🪂 **[Freefall](https://github.com/walidboulanouar/freefall/pull/899)** · Contributor to the open-source macOS screen and voice agent (floating Dock steering bar, on-device local voice, OpenRouter model catalogue, permissions and stability hardening)
 
-### Other work
+## Building in Private
 
-* Multi-host agent tooling and shared skill libraries that organise instructions, tool routing and memory across AI coding environments.
-* Self-hosted business operations, local invoicing apps and repeatable site setups built around step-by-step workflows and human approval gates.
-* Local-only RAW media sorting tools for photographers that handle EXIF-date renaming, structured event folders and local backup.
-* Practical AI workflow guides and training materials for small businesses.
+- 🧠 **Multi-host agent tooling** · Shared skill libraries, tool routing and persistent memory across AI coding environments
+- ⚙️ **Self-hosted business ops** · Local invoicing, CRM workflows, human approval gates and repeatable Astro.js site systems
+- 🗂️ **Local RAW media tools** · Offline EXIF-date sorting, structured event folders and local backup pipelines for photographers
+- 📘 **Small business AI guides** · Practical workflow setups and training built from real client services and onboarding experience
 
-### Links
+## Connect
 
-#### Personal brand
-
-* [nikolasgannon.com.au](https://www.nikolasgannon.com.au)
-* [LinkedIn](https://www.linkedin.com/in/nikolasgannon)
-* [X](https://x.com/nikolasgannon)
-
-#### Photography
-
-* [Inner West Event Photography](https://www.innerwesteventphotography.com.au)
-* [Instagram @nikgannonphotography](https://www.instagram.com/nikgannonphotography)
-* [Unsplash @nikolasgannon](https://unsplash.com/@nikolasgannon)
-
-### Contact
-
-Email me at [hello@nikolasgannon.com.au](mailto:hello@nikolasgannon.com.au).
+[nikolasgannon.com.au](https://www.nikolasgannon.com.au) · [LinkedIn](https://www.linkedin.com/in/nikolasgannon) · [X](https://x.com/nikolasgannon) · [Instagram @nikgannonphotography](https://www.instagram.com/nikgannonphotography) · [Unsplash](https://unsplash.com/@nikolasgannon) · [hello@nikolasgannon.com.au](mailto:hello@nikolasgannon.com.au)
