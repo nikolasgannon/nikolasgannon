@@ -21,6 +21,8 @@ I shoot live events across Sydney's Inner West, tinker with local-first tools fo
 
 🛰️ **[Swarm Visualiser for Orca](https://github.com/nikolasgannon/orca-swarm-visualiser)** · Open-source MIT add-on for Orca ADE that maps active coding agents across git worktrees over HTTP and SSE
 
+## Contributions
+
 🪂 **[Freefall](https://github.com/walidboulanouar/freefall/pull/899)** · Contributor to the open-source macOS screen and voice agent (floating Dock bar, on-device voice, OpenRouter catalogue, permissions and stability)
 
 ## Building in Private
