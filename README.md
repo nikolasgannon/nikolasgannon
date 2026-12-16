@@ -33,4 +33,6 @@ Photographer by trade, systems builder by habit. I build deterministic AI workfl
 
 ## Connect
 
-[nikolasgannon.com.au](https://www.nikolasgannon.com.au) · [LinkedIn](https://www.linkedin.com/in/nikolasgannon) · [X](https://x.com/nikolasgannon) · [Instagram @nikgannonphotography](https://www.instagram.com/nikgannonphotography) · [Unsplash](https://unsplash.com/@nikolasgannon) · [hello@nikolasgannon.com.au](mailto:hello@nikolasgannon.com.au)
+[Email](mailto:hello@nikolasgannon.com.au) · [LinkedIn](https://www.linkedin.com/in/nikolasgannon) · [X](https://x.com/nikolasgannon)
+
+[Website](https://www.nikolasgannon.com.au) · [Instagram](https://www.instagram.com/nikgannonphotography) · [Unsplash](https://unsplash.com/@nikolasgannon)
